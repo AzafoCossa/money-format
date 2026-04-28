@@ -12,7 +12,7 @@ Via Composer
 
 ## Credits
 
-- [Azafo Cossa][https://github.com/AzafoCossa]
-- [All Contributors][link-contributors]
+- [Azafo Cossa](https://github.com/AzafoCossa)
+- [All Contributors](https://github.com/AzafoCossa/money-format/graphs/contributors)
 
 [link-author]: https://github.com/AzafoCossa
